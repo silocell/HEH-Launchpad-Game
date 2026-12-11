@@ -103,15 +103,15 @@ const UPGRADES = [
    die. A game for a school should not teach anybody that losing is a
    thing you can pay to undo. */
 const POWERS = [
-  { key:"shield", word:"SHIELD", colour:"#6ea8ff", weight:3,
+  { key:"shield", word:"SHIELD", colour:"#8C97E1", weight:3,
     says:"Shield up \u2014 it'll take the next wrong one" },
-  { key:"slow",   word:"SLOW",   colour:"#3ddc97", weight:3,
+  { key:"slow",   word:"SLOW",   colour:"#52C7A4", weight:3,
     says:"Slowed down \u2014 more time to think" },
-  { key:"double", word:"x2",     colour:"#ffc857", weight:2,
+  { key:"double", word:"x2",     colour:"#EEB868", weight:2,
     says:"Double points for the next five" },
-  { key:"fifty",  word:"50:50",  colour:"#c79bff", weight:3,
+  { key:"fifty",  word:"50:50",  colour:"#E3B7DF", weight:3,
     says:"One wrong gate taken away on the next one" },
-  { key:"heart",  word:"+LIFE",  colour:"#ff8fa3", weight:2,
+  { key:"heart",  word:"+LIFE",  colour:"#F0A99E", weight:2,
     says:"An extra life" }
 ];
 
@@ -229,7 +229,7 @@ function drawLabel(canvas, text, colour){
   g.lineTo(6,6+r); g.quadraticCurveTo(6,6,6+r,6);
   g.closePath(); g.fill(); g.stroke();
 
-  g.fillStyle = "#17202b";
+  g.fillStyle = "#14182E";
   g.textAlign = "center"; g.textBaseline = "middle";
   let size = 150;
   do { g.font = "800 " + size + "px 'Bricolage Grotesque', Trebuchet MS, sans-serif"; size -= 4; }
@@ -397,7 +397,7 @@ function placeGates(){
   for (const g of gateSet) g.mesh.material.color.setHex(0xffffff);
   question.options.forEach((opt, i) => {
     drawLabel(gateSet[i].canvas, i === blanked ? "\u2014" : opt,
-              i === blanked ? "#c6cdd6" : "#ffffff");
+              i === blanked ? "#BDC2DF" : "#FDFCF9");
     gateSet[i].tex.needsUpdate = true;
     gateSet[i].mesh.position.set(LANES[i], 1.7, SPAWN_Z);
     gateSet[i].mesh.visible = true;
@@ -1160,7 +1160,7 @@ try {
       if (!question) return;
       question.options.forEach((opt, i) => {
         drawLabel(gateSet[i].canvas, i === question.blanked ? "\u2014" : opt,
-                  i === question.blanked ? "#c6cdd6" : "#ffffff");
+                  i === question.blanked ? "#BDC2DF" : "#FDFCF9");
         gateSet[i].tex.needsUpdate = true;
       });
     }).catch(() => {});
