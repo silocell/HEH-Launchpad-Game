@@ -397,7 +397,7 @@ function placeGates(){
   for (const g of gateSet) g.mesh.material.color.setHex(0xffffff);
   question.options.forEach((opt, i) => {
     drawLabel(gateSet[i].canvas, i === blanked ? "\u2014" : opt,
-              i === blanked ? "#BDC2DF" : "#FDFCF9");
+              i === blanked ? "#BDC2DF" : "#FBFBFB");
     gateSet[i].tex.needsUpdate = true;
     gateSet[i].mesh.position.set(LANES[i], 1.7, SPAWN_Z);
     gateSet[i].mesh.visible = true;
@@ -1160,7 +1160,7 @@ try {
       if (!question) return;
       question.options.forEach((opt, i) => {
         drawLabel(gateSet[i].canvas, i === question.blanked ? "\u2014" : opt,
-                  i === question.blanked ? "#BDC2DF" : "#FDFCF9");
+                  i === question.blanked ? "#BDC2DF" : "#FBFBFB");
         gateSet[i].tex.needsUpdate = true;
       });
     }).catch(() => {});

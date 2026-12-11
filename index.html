@@ -21,7 +21,7 @@ try{ var m = document.cookie.match(/(?:^|; )hl_theme=(dark|light|system)/), t = 
 :root{
   --ink:#171B34; --ink-soft:#625189;
   --good:#30A07E; --bad:#E7715F; --accent:#5A6AD4; --gold:#E6951C;
-  --card:#FDFCF9; --card-2:#FBF8F2; --btn:#EDEEF8;
+  --card:#FBFBFB; --card-2:#F6F6F7; --btn:#EDEEF8;
   --lift:rgba(27,36,48,.18); --drop:rgba(27,36,48,.55);
   --scrim:rgba(14,32,48,.55);
   /* The sky. Drawn by the page, not the scene - a gradient costs
@@ -99,7 +99,7 @@ canvas.knock{animation:knock .34s ease-out}
 
 /* The streak. Not a score, not a life - just the thing that makes you
    not want to get the next one wrong. */
-#streak{align-self:center;margin-top:8px;background:#E89F31;color:#FDFCF9;
+#streak{align-self:center;margin-top:8px;background:#E89F31;color:#FBFBFB;
   border-radius:999px;padding:5px 16px;font-family:var(--font-display);
   font-weight:800;font-size:.82rem;letter-spacing:.04em;white-space:nowrap;
   box-shadow:0 3px 0 rgba(27,36,48,.22), 0 10px 22px -10px rgba(255,122,26,.9)}
@@ -132,7 +132,7 @@ canvas.knock{animation:knock .34s ease-out}
   78%{opacity:1} 100%{opacity:0;transform:translate(-50%,-50%) scale(1.04)}
 }
 #tier{position:absolute;z-index:3;left:50%;top:34%;pointer-events:none;opacity:0;
-  background:var(--accent);color:#FDFCF9;border-radius:16px;padding:10px 26px;
+  background:var(--accent);color:#FBFBFB;border-radius:16px;padding:10px 26px;
   font-family:var(--font-display);font-weight:800;letter-spacing:.06em;
   font-size:clamp(1rem,4vw,1.6rem);max-width:88vw;text-align:center;
   box-shadow:0 6px 0 rgba(13,41,120,.5), 0 20px 44px -16px rgba(47,107,255,.9)}
@@ -189,13 +189,13 @@ button{font:inherit;cursor:pointer;border-radius:14px;padding:11px 16px;font-wei
   border:0;background:var(--btn);color:var(--ink);box-shadow:0 3px 0 var(--lift);
   transition:transform .06s}
 button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--lift)}
-button.on{background:var(--accent);color:#FDFCF9}
+button.on{background:var(--accent);color:#FBFBFB}
 :root[data-theme="dark"] button.on, :root[data-theme="dark"] button.go{color:#0C0F1F}
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]) button.on,
   :root:not([data-theme="light"]) button.go{color:#0C0F1F}
 }
-button.go{width:100%;background:var(--good);color:#FDFCF9;font-size:1.15rem;padding:15px;
+button.go{width:100%;background:var(--good);color:#FBFBFB;font-size:1.15rem;padding:15px;
   font-family:var(--font-display);letter-spacing:.01em;box-shadow:0 5px 0 #247960}
 button.go:active{box-shadow:0 2px 0 #247960}
 .small{font-size:.76rem;color:var(--ink-soft);line-height:1.5;margin:14px 0 0}
@@ -212,7 +212,7 @@ button.tab{width:100%;margin-top:12px;background:var(--card-2);font-size:.92rem}
 .up .what b{display:block;font-family:var(--font-display);font-size:1rem}
 .up .what span{display:block;font-size:.76rem;color:var(--ink-soft);line-height:1.4}
 .up button{flex:0 0 auto;min-width:84px;font-size:.86rem;padding:9px 12px}
-.up button.owned{background:var(--good);color:#FDFCF9;cursor:default;box-shadow:none}
+.up button.owned{background:var(--good);color:#FBFBFB;cursor:default;box-shadow:none}
 .up button[disabled]:not(.owned){opacity:.5;cursor:default}
 :root[data-theme="dark"] .up button.owned{color:#0C0F1F}
 @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .up button.owned{color:#0C0F1F} }
@@ -232,7 +232,7 @@ button.tab{width:100%;margin-top:12px;background:var(--card-2);font-size:.92rem}
 <script src="https://civilinitiatives.org/auth-store.js?b=20261026a"></script>
 <script src="https://civilinitiatives.org/games-gate.js?b=20261027h" data-kind="learning"></script>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=2"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 
